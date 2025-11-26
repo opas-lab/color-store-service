@@ -1,0 +1,8 @@
+boto3
+fastapi
+fastapi-pagination
+psycopg2-binary
+pyyaml
+python-multipart
+sqlalchemy
+uvicorn

@@ -1,0 +1,19 @@
+log:
+  level: info
+
+api:
+  root_path:
+  docs_url: /docs
+  redoc_url: /redoc
+
+db:
+  uri: changeit
+  create_all: false
+
+s3:
+  endpoint: changeit
+  region: changeit
+  ak: changeit
+  sk: changeit
+  bucket: store
+  timeout: 3600
